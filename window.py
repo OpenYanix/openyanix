@@ -22,10 +22,14 @@ except ImportError:
     QWebEngineView = None
 
 SUPPORT_URL = "https://github.com/OpenYanix/openyanix/issues"
-DISCORD_URL = "https://discord.gg/7JC4FGn69U"
+DISCORD_URL = "https://example.com"
 CREDITS = """OpenYanix by Hludwig Grunwil
-Based on the idea of Yanix Launcher by NikoYandere
-(basically me but ehh who cares?)"""
+Based on the idea of Yanix Launcher by OpenYanix Organization
+(basically me but ehh who cares?)
+Yanix Launcher's Credits:
+Volunteers: Ayovizzion, Ashxlek
+Supporters: Akashiraii, SlayAllDay2, Sara-chan
+OpenYanix is an Clean Room Project by OpenYanix Organization"""
 
 
 def normalize_url(text):
