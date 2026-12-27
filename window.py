@@ -29,7 +29,7 @@ Based on the idea of Yanix Launcher by NikoYandere/DT
 Yanix Launcher's Credits:
 Volunteers: Ayovizzion, Ashxlek
 Supporters: Akashiraii, SlayAllDay2, Sara-chan
-OpenYanix is an Clean Room Project by OpenYanix Organization"""
+OpenYanix is an Reverse Engineering Project by OpenYanix Organization"""
 
 
 def normalize_url(text):
