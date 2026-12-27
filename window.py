@@ -24,7 +24,7 @@ except ImportError:
 SUPPORT_URL = "https://github.com/OpenYanix/openyanix/issues"
 DISCORD_URL = "https://example.com"
 CREDITS = """OpenYanix by Hludwig Grunwil
-Based on the idea of Yanix Launcher by OpenYanix Organization
+Based on the idea of Yanix Launcher by NikoYandere/DT
 (basically me but ehh who cares?)
 Yanix Launcher's Credits:
 Volunteers: Ayovizzion, Ashxlek
