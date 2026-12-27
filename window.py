@@ -22,7 +22,7 @@ except ImportError:
     QWebEngineView = None
 
 SUPPORT_URL = "https://github.com/OpenYanix/openyanix/issues"
-DISCORD_URL = "https://example.com"
+DISCORD_URL = "https://discord.gg/UeNSdVyBH7"
 CREDITS = """OpenYanix by Hludwig Grunwil
 Based on the idea of Yanix Launcher by NikoYandere/DT
 (basically me but ehh who cares?)
