@@ -25,10 +25,7 @@ SUPPORT_URL = "https://github.com/OpenYanix/openyanix/issues"
 DISCORD_URL = "https://discord.gg/7JC4FGn69U"
 CREDITS = """OpenYanix by Hludwig Grunwil
 Based on the idea of Yanix Launcher by NikoYandere
-(basically me but ehh who cares?)
-Volunteers: Ayovizzion, Ashxlek
-Supporters: Akashiraii, SlayAllDay2, Sara-chan
-Yandere Simulator is made by YandereDev"""
+(basically me but ehh who cares?)"""
 
 
 def normalize_url(text):
