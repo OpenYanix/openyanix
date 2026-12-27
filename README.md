@@ -1,6 +1,6 @@
 # OpenYanix
 
-## This project is derived from Reverse Engineering — "Clean Room" of RollingYanix in version 20251223
+## This project is derived from Reverse Engineering of RollingYanix in version 20251223
 
 **Warning: OpenYanix does not support YandereDev's actions under any circumstances.**
 
